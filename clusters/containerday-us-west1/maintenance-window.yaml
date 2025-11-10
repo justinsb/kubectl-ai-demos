@@ -1,0 +1,7 @@
+maintenancePolicy:
+  window:
+    recurringWindow:
+      window:
+        startTime: "2025-11-10T06:00:00Z"
+        endTime: "2025-11-10T12:00:00Z"
+      recurrence: "FREQ=WEEKLY;BYDAY=SU,SA"
